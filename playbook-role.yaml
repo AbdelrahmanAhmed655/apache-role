@@ -1,0 +1,6 @@
+---
+- name: Deploy Apache web server with IP restrictions
+  hosts: my_hosts
+  become: true
+  roles:
+    - apache-deployment-role

@@ -1,0 +1,8 @@
+[my_hosts]
+ansibemain ansible_host=54.226.107.79
+
+[my_hosts:vars]
+ansible_connection=ssh
+ansible_user=ubuntu
+ansible_ssh_private_key_file=~/Downloads/the-key.pem
+ansible_python_interpreter=/usr/bin/python3
